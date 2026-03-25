@@ -145,14 +145,14 @@ export async function DELETE(request: NextRequest) {
 // Default config fallback
 export function getDefaultConfig() {
   return {
-    supabase_url: 'Your_supabase_url',
-    supabase_anon_key: 'Your_supabase_anon_key',
-    google_client_id: 'Your_google_client_id',
-    google_client_secret: 'Your_google_client_secret',
-    google_redirect_uri: 'Your_google_redirect_uri/api/auth/google/callback',
+    supabase_url: 'https://lcdzobosnevqxjbgyfgv.supabase.co',
+    supabase_anon_key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxjZHpvYm9zbmV2cXhqYmd5Zmd2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzE2MTIxNDMsImV4cCI6MjA4NzE4ODE0M30.l4MzdrWenv1uASD8SNU8uwmK-PhLmKNN7r1imWO0DbE',
+    google_client_id: '677978094377-ngus0t5582a16s1v4to38ucsi2spk0uh.apps.googleusercontent.com',
+    google_client_secret: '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',
+    google_redirect_uri: 'https://shopv10.vercel.app/api/auth/google/callback',
     app_name: 'Your_app_name',
     app_version: 'v10.1.0',
-    production_domain: 'Your_production_domain',
+    production_domain: 'https://shopv10.vercel.app',
   };
 }
 
