@@ -17,17 +17,17 @@ const DEFAULT_CONFIG = {
   // 🔐 SUPABASE DATABASE
   // ===========================================
   supabase: {
-    url: 'Your_supabase_url',
-    anonKey: 'Your_supabase_anonKey',
+    url: 'https://lcdzobosnevqxjbgyfgv.supabase.co',
+    anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxjZHpvYm9zbmV2cXhqYmd5Zmd2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzE2MTIxNDMsImV4cCI6MjA4NzE4ODE0M30.l4MzdrWenv1uASD8SNU8uwmK-PhLmKNN7r1imWO0DbE',
   },
 
   // ===========================================
   // 🔗 GOOGLE DRIVE
   // ===========================================
   google: {
-    clientId: 'Your_google_clientId',
-    clientSecret: 'Your_google_clientSecret',
-    redirectUri: 'Your_google_redirectUri',
+    clientId: '677978094377-ngus0t5582a16s1v4to38ucsi2spk0uh.apps.googleusercontent.com',
+    clientSecret: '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',
+    redirectUri: 'https://shopv10.vercel.app/api/auth/google/callback',
   },
 
   // ===========================================
@@ -36,7 +36,7 @@ const DEFAULT_CONFIG = {
   app: {
     name: 'Your_app_name',
     version: 'v10.1.0',
-    productionDomain: 'Your_productionDomain',
+    productionDomain: 'https://shopv10.vercel.app',
   },
 };
 
